@@ -3,6 +3,10 @@
 <img width="1376" height="768" alt="Image" src="https://github.com/user-attachments/assets/fe9b67f2-e5c4-4c32-b2bb-cfa157a8c66d" />
 
 
+# 📊 Dashboard
+
+https://sites.google.com/view/dashboard-semeando-o-sucesso-c/full-page-embed?authuser=1
+
 # 📑 Estudo de Caso
 
 <img width="530" height="354" alt="Image" src="https://github.com/user-attachments/assets/038008dd-04d9-48a0-acc3-2e3ffbd31174" />
